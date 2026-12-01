@@ -1,6 +1,6 @@
 {
   "name": "shopping-cart-next",
-  "version": "1.3.353",
+  "version": "1.3.354",
   "private": true,
   "scripts": {
     "dev": "next dev --webpack",
