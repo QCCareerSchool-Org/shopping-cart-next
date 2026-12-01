@@ -138,7 +138,7 @@ export const gaAddToCart = (googleIds: GoogleIds, price: Price, courses: CourseP
     return;
   }
 
-  const { analyticsId, adsId } = googleIds;
+  const { analyticsId, adsId, conversionLabels } = googleIds;
   const items = getItems(courses, plan);
   const value = getValue(items);
 
@@ -162,6 +162,15 @@ export const gaAddToCart = (googleIds: GoogleIds, price: Price, courses: CourseP
         id: item.item_id,
         google_business_vertical: 'education', // eslint-disable-line camelcase
       })),
+    });
+  }
+
+  if (adsId && conversionLabels?.addToCart) {
+    // Google Ads add to cart conversion event
+    gaEvent('conversion', {
+      send_to: `${adsId}/${conversionLabels.addToCart}`, // eslint-disable-line camelcase
+      value,
+      currency: price.currency.code,
     });
   }
 };
@@ -202,17 +211,27 @@ export const gaBeginCheckout = (googleIds: GoogleIds, price: Price, plan: Paymen
     return;
   }
 
-  const { analyticsId } = googleIds;
+  const { analyticsId, adsId, conversionLabels } = googleIds;
   const items = getItems(price.courses, plan);
+  const value = getValue(items);
 
   if (analyticsId) {
     // GA4 e-commerce begin checkout event
     gaEvent('begin_checkout', {
       send_to: analyticsId, // eslint-disable-line camelcase
       currency: price.currency.code,
-      value: getValue(items),
+      value,
       ...getCoupon(price),
       items,
+    });
+  }
+
+  if (adsId && conversionLabels?.beginCheckout) {
+    // Google Ads begin checkout conversion event
+    gaEvent('conversion', {
+      send_to: `${adsId}/${conversionLabels.beginCheckout}`, // eslint-disable-line camelcase
+      value,
+      currency: price.currency.code,
     });
   }
 };
