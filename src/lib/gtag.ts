@@ -167,10 +167,9 @@ export const gaAddToCart = (googleIds: GoogleIds, price: Price, courses: CourseP
 
   if (adsId && conversionLabels?.addToCart) {
     // Google Ads add to cart conversion event
+    // no value: an add to cart isn't revenue (the action's default value is set to 0 in Google Ads)
     gaEvent('conversion', {
       send_to: `${adsId}/${conversionLabels.addToCart}`, // eslint-disable-line camelcase
-      value,
-      currency: price.currency.code,
     });
   }
 };
@@ -228,10 +227,9 @@ export const gaBeginCheckout = (googleIds: GoogleIds, price: Price, plan: Paymen
 
   if (adsId && conversionLabels?.beginCheckout) {
     // Google Ads begin checkout conversion event
+    // no value: a checkout isn't revenue (the action's default value is set to 0 in Google Ads)
     gaEvent('conversion', {
       send_to: `${adsId}/${conversionLabels.beginCheckout}`, // eslint-disable-line camelcase
-      value,
-      currency: price.currency.code,
     });
   }
 };
