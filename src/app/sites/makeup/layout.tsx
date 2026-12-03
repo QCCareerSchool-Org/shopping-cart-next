@@ -45,7 +45,7 @@ const MakeupLayout: LayoutComponent = async ({ children }) => {
 
   return (
     <div>
-      {googleIds.analyticsId && <GoogleAnalytics id={googleIds.analyticsId} adsId={googleIds.adsId} userValues={userValues} />}
+      {googleIds.analyticsId && <GoogleAnalytics id={googleIds.analyticsId} adsIds={googleIds.adsAccounts.map(a => a.id)} userValues={userValues} />}
       <Facebook id="1531219047676834" userValues={userValues} />
       <Tiktok id="CJ6H6NBC77UC1837TT70" />
       <Bing id="5105215" userValues={userValues} />

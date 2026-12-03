@@ -49,7 +49,7 @@ const WellnessLayout: LayoutComponent = async ({ children }) => {
 
   return (
     <div>
-      {googleIds.analyticsId && <GoogleAnalytics id={googleIds.analyticsId} adsId={googleIds.adsId} userValues={userValues} />}
+      {googleIds.analyticsId && <GoogleAnalytics id={googleIds.analyticsId} adsIds={googleIds.adsAccounts.map(a => a.id)} userValues={userValues} />}
       <Facebook id="1725004270923176" userValues={userValues} />
       <Bing id="28484716" userValues={userValues} />
       {process.env.ACTIVE_CAMPAIGN_ID && <ActiveCampaign id={process.env.ACTIVE_CAMPAIGN_ID} userValues={userValues} />}
