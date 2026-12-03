@@ -28,6 +28,7 @@ const designAdsAccounts: GoogleAdsAccount[] = [
 ];
 const eventAdsAccounts: GoogleAdsAccount[] = [
   { id: 'AW-1071836607', conversionLabels: { addToCart: 'OV_RCN7ZjMMdEL_bi_8D', beginCheckout: '-u_JCMbZi8MdEL_bi_8D' } },
+  { id: 'AW-18609836240', conversionLabels: { addToCart: '2V5OCOjMv8QdENCh7qlF', beginCheckout: 'gYr8CIbcv8QdENCh7qlF' } },
 ];
 const makeupAdsAccounts: GoogleAdsAccount[] = [
   { id: 'AW-1071836607', conversionLabels: { addToCart: 'sHhXCJjzjcMdEL_bi_8D', beginCheckout: 'Q2jsCJK0jMMdEL_bi_8D' } },
