@@ -138,7 +138,7 @@ export const gaAddToCart = (googleIds: GoogleIds, price: Price, courses: CourseP
     return;
   }
 
-  const { analyticsId, adsId, conversionLabels } = googleIds;
+  const { analyticsId, adsAccounts } = googleIds;
   const items = getItems(courses, plan);
   const value = getValue(items);
 
@@ -153,24 +153,24 @@ export const gaAddToCart = (googleIds: GoogleIds, price: Price, courses: CourseP
     });
   }
 
-  if (adsId) {
+  for (const account of adsAccounts) {
     // Google Ads dynamic remarketing add to cart event
     gaEvent('add_to_cart', {
-      send_to: adsId, // eslint-disable-line camelcase
+      send_to: account.id, // eslint-disable-line camelcase
       value,
       items: items.map((item): GoogleAdsEducationItem => ({
         id: item.item_id,
         google_business_vertical: 'education', // eslint-disable-line camelcase
       })),
     });
-  }
 
-  if (adsId && conversionLabels?.addToCart) {
-    // Google Ads add to cart conversion event
-    // no value: an add to cart isn't revenue (the action's default value is set to 0 in Google Ads)
-    gaEvent('conversion', {
-      send_to: `${adsId}/${conversionLabels.addToCart}`, // eslint-disable-line camelcase
-    });
+    if (account.conversionLabels.addToCart) {
+      // Google Ads add to cart conversion event
+      // no value: an add to cart isn't revenue (the action's default value is set to 0 in Google Ads)
+      gaEvent('conversion', {
+        send_to: `${account.id}/${account.conversionLabels.addToCart}`, // eslint-disable-line camelcase
+      });
+    }
   }
 };
 
@@ -210,7 +210,7 @@ export const gaBeginCheckout = (googleIds: GoogleIds, price: Price, plan: Paymen
     return;
   }
 
-  const { analyticsId, adsId, conversionLabels } = googleIds;
+  const { analyticsId, adsAccounts } = googleIds;
   const items = getItems(price.courses, plan);
   const value = getValue(items);
 
@@ -225,11 +225,13 @@ export const gaBeginCheckout = (googleIds: GoogleIds, price: Price, plan: Paymen
     });
   }
 
-  if (adsId && conversionLabels?.beginCheckout) {
-    // Google Ads begin checkout conversion event
-    // no value: a checkout isn't revenue (the action's default value is set to 0 in Google Ads)
-    gaEvent('conversion', {
-      send_to: `${adsId}/${conversionLabels.beginCheckout}`, // eslint-disable-line camelcase
-    });
+  for (const account of adsAccounts) {
+    if (account.conversionLabels.beginCheckout) {
+      // Google Ads begin checkout conversion event
+      // no value: a checkout isn't revenue (the action's default value is set to 0 in Google Ads)
+      gaEvent('conversion', {
+        send_to: `${account.id}/${account.conversionLabels.beginCheckout}`, // eslint-disable-line camelcase
+      });
+    }
   }
 };

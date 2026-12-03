@@ -32,7 +32,7 @@ const WritingLayout: LayoutComponent = ({ children }) => {
   const googleIds = getGoogleIds('Winghill Writing School');
   return (
     <div>
-      {googleIds.analyticsId && <GoogleAnalytics id={googleIds.analyticsId} adsId={googleIds.adsId} />}
+      {googleIds.analyticsId && <GoogleAnalytics id={googleIds.analyticsId} adsIds={googleIds.adsAccounts.map(a => a.id)} />}
       <Header />
       {children}
       <Footer />
