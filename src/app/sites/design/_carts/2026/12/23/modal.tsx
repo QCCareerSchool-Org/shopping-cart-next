@@ -5,7 +5,7 @@ import type { FC } from 'react';
 import { FaAward, FaUsers } from 'react-icons/fa';
 import { FaArrowTrendUp } from 'react-icons/fa6';
 
-import BonusItemsImage from './color-kit-v2.jpg';
+import BonusItemsImage from './career-toolkit.jpg';
 import { PromoModal } from '@/components/promoModal';
 
 interface Props {
@@ -70,8 +70,8 @@ const Design20261223ModalRight: FC = () => (
     <div className="container p-0 rounded overflow-hidden border">
       <Image src={BonusItemsImage} alt="" className="img-fluid" />
       <div className="p-4 rounded bg-light">
-        <h4 className="fw-bold mb-2">TEXTBOOKS + COLOR WHEEL + FANDECK INCLUDED</h4>
-        <p>For a limited time, enroll in any QC Design School course and receive a color wheel and a fan deck at no extra cost!</p>
+        <h4 className="fw-bold mb-2">CAREER-LAUNCH TOOLKIT INCLUDED</h4>
+        <p className="mb-0">Every course enrollment includes ready-to-use client contracts, invoice templates, marketing and business planning tools, plus 4 months of access to DesignFiles.</p>
       </div>
     </div>
   </>

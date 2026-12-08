@@ -1,10 +1,8 @@
 'use client';
 
-import Image from 'next/image';
 import type { FC } from 'react';
 import { FaCheckCircle, FaPlusCircle } from 'react-icons/fa';
 
-import BooksImage from './books.jpg';
 import { PromoModal, PromoModalDarkBlueBox } from '@/components/promoModal';
 
 interface Props {
@@ -30,7 +28,7 @@ const Event20261209ModalHeading: FC = () => (
       <FaPlusCircle /> Additional Certifications
     </div>
     <h2 className="fs-2 fw-bolder mb-2" style={{ color: '#0A0F3D' }}>Unlock Your Event Planning Career</h2>
-    <p className="text-secondary mb-0">Enroll in any foundation course and get two specialty courses FREE!</p>
+    <p className="text-secondary mb-0">Enroll today and get a second course FREE!</p>
   </div>
 );
 
@@ -50,7 +48,7 @@ const Event20261209ModalLeft: FC = () => (
         {services.map(service => (
           <li key={service} className="d-flex align-items-start gap-3">
             <div style={{ width: 16 }}><FaCheckCircle className="text-primary mt-1 flex-shrink-0" /></div>
-            <span>{service}</span>
+            <div className="text-start">{service}</div>
           </li>
         ))}
       </ul>
@@ -66,16 +64,14 @@ const Event20261209ModalLeft: FC = () => (
 );
 
 const Event20261209ModalRight: FC = () => (
-  <>
-    <div className="container p-0 rounded overflow-hidden border">
-      <Image src={BooksImage} alt="" className="img-fluid" />
-      <div className="p-4 rounded bg-light">
-        <h4 className="fw-bold mb-2">TEXTBOOKS + PORTFOLIO INCLUDED</h4>
-        <p>For a limited-time only, course textbooks and a leather portfolio are included with every Event & Wedding Planning enrollment.</p>
-      </div>
-    </div>
-
-  </>
+  <div>
+    <h4 className="fw-bold mb-2">Lifetime Certification</h4>
+    <p>Earn globally recognized designations that build credibility and support your career long-term.</p>
+    <h4 className="fw-bold mb-2">Mentorship from Industry Experts</h4>
+    <p>Professional audio feedback sessions from a practicing event expert and business owner.</p>
+    <h4 className="fw-bold mb-2">Business Training Built In</h4>
+    <p className="mb-0">Actionable strategies and mentorship to confidently launch, market, and grow your business</p>
+  </div>
 );
 
 const services = [
