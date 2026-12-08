@@ -28,7 +28,7 @@ export const Grooming20261209: FC<Props> = ({ date, period }) => (
       dynamicCourseDescriptions="SHOW"
       visualPaymentPlans
       dynamicCourseMessages={[ Save50CourseMessage ]}
-      promoCodeDefault="PET400OFF"
+      promoCodeDefault="PET300OFF"
     />
   </>
 );

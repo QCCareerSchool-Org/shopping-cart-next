@@ -1,9 +1,9 @@
 import type { FC } from 'react';
 
-import DesktopEnds from './desktop-ends.jpg';
-import Desktop from './desktop.jpg';
-import MobileEnds from './mobile-ends.jpg';
-import Mobile from './mobile.jpg';
+import DesktopEnds from './desktop-grooming-ends.jpg';
+import Desktop from './desktop-grooming.jpg';
+import MobileEnds from './mobile-grooming-ends.jpg';
+import Mobile from './mobile-grooming.jpg';
 import { PromoImage } from '@/components/promoImage';
 
 interface Props {

@@ -25,7 +25,7 @@ export const Pet20261209Modal: FC<Props> = props => (
 const Pet20261209ModalHeading: FC = () => (
   <div className="position-relative z-1 flex-grow-1">
     <div className="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-bold text-uppercase mb-3" style={{ backgroundColor: 'rgba(13, 110, 253, 0.1)', color: '#0A0F3D', border: '1px solid rgba(13, 110, 253, 0.2)' }}>
-      <FaDog /> Cyber Monday Offer
+      <FaDog /> Pet Care Career
     </div>
     <h2 className="fs-2 fw-bolder mb-2" style={{ color: '#0A0F3D' }}>Unlock Your Pet Care Career</h2>
     <p className="text-secondary mb-0">Enroll in any pet care course and save an extra $400 on your tuition!</p>
