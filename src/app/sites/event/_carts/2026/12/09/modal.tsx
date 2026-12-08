@@ -27,7 +27,7 @@ const Event20261209ModalHeading: FC = () => (
     <div className="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-bold text-uppercase mb-3" style={{ backgroundColor: 'rgba(13, 110, 253, 0.1)', color: '#0A0F3D', border: '1px solid rgba(13, 110, 253, 0.2)' }}>
       <FaPlusCircle /> Additional Certifications
     </div>
-    <h2 className="fs-2 fw-bolder mb-2" style={{ color: '#0A0F3D' }}>Unlock Your Event Planning Career</h2>
+    <h2 className="fs-2 fw-bolder mb-2" style={{ color: '#0A0F3D' }}>Expand Your Services with a Free Second Course</h2>
     <p className="text-secondary mb-0">Enroll today and get a second course FREE!</p>
   </div>
 );

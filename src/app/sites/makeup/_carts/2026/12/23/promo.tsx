@@ -10,7 +10,7 @@ import { Section } from '@/components/section';
 import { useToggle } from '@/hooks/useToggle';
 import type { LastChancePeriodDTO } from '@/lib/period';
 
-const backgroundColor = '#eceef0';
+const backgroundColor = '#f4f4f4';
 
 interface Props {
   date: number;
