@@ -35,6 +35,7 @@ const makeupAdsAccounts: GoogleAdsAccount[] = [
 ];
 const petAdsAccounts: GoogleAdsAccount[] = [
   { id: 'AW-1071836607', conversionLabels: { addToCart: 'gnV_CPGojMMdEL_bi_8D', beginCheckout: 'e3HOCPrCjMMdEL_bi_8D' } },
+  { id: 'AW-18609835316', conversionLabels: { addToCart: 'W2r4CL2KyMQdELSa7qlF', beginCheckout: 'AwtsCIjDy8QdELSa7qlF' } },
 ];
 const wellnessAdsAccounts: GoogleAdsAccount[] = [
   { id: 'AW-1071836607', conversionLabels: { addToCart: 'zN78CNyujMMdEL_bi_8D', beginCheckout: 'Hf3wCMj5i8MdEL_bi_8D' } },

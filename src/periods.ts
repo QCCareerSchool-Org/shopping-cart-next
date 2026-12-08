@@ -1,5 +1,17 @@
 import { lastChancePeriod, lastChanceWithExtensionPeriod } from './lib/period';
 
+export const december23 = lastChancePeriod(
+  Date.UTC(2026, 11, 23, 8), // 2026-12-23T03:00 (08:00 UTC)
+  Date.UTC(2027, 0, 8, 8), // 2027-01-08T03:00 (08:00 UTC)
+  Date.UTC(2027, 0, 9, 8), // 2027-01-09T03:00 (08:00 UTC)
+);
+
+export const december09 = lastChancePeriod(
+  Date.UTC(2026, 11, 9, 8), // 2026-12-09T03:00 (08:00 UTC)
+  Date.UTC(2026, 11, 18, 8), // 2026-12-18T03:00 (08:00 UTC)
+  Date.UTC(2026, 11, 19, 8), // 2026-12-19T03:00 (08:00 UTC)
+);
+
 export const november28 = lastChancePeriod(
   Date.UTC(2026, 10, 28, 8), // 2026-11-28T03:00 (08:00 UTC)
   Date.UTC(2026, 11, 4, 8), // 2026-12-04T03:00 (08:00 UTC)
