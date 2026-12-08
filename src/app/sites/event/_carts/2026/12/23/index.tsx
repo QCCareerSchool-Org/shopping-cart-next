@@ -5,7 +5,7 @@ import { agreementLinks } from '@/app/sites/event/agreementLinks';
 import { courseGroups } from '@/app/sites/event/courseGroups';
 import { Guarantee } from '@/app/sites/event/guarantee';
 import { Save50CourseMessage } from '@/components/dynamicCourseMessages/save50';
-import { TwoFreeEventSpecialtyEDDynamicMessage } from '@/components/dynamicCourseMessages/twoFreeEventSpecialtyED';
+import { TwoFreeEventSpecialtyDynamicMessage } from '@/components/dynamicCourseMessages/twoFreeEventSpecialty';
 import { Form } from '@/components/form';
 import type { LastChancePeriodDTO } from '@/lib/period';
 
@@ -26,8 +26,8 @@ export const Event20261223: FC<Props> = ({ date, period }) => (
       agreementLinks={agreementLinks}
       dynamicCourseDescriptions="HIDE"
       visualPaymentPlans
-      promoCodeDefault="2SPECIALTY"
-      dynamicCourseMessages={[ TwoFreeEventSpecialtyEDDynamicMessage, Save50CourseMessage ]}
+      promoCodeDefault="2SPECIALTY100"
+      dynamicCourseMessages={[ TwoFreeEventSpecialtyDynamicMessage, Save50CourseMessage ]}
     />
   </>
 );

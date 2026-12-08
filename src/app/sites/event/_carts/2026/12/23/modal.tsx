@@ -28,7 +28,7 @@ const Event20261223ModalHeading: FC = () => (
       <FaPlusCircle /> Additional Certifications
     </div>
     <h2 className="fs-2 fw-bolder mb-2" style={{ color: '#0A0F3D' }}>Unlock Your Event Planning Career</h2>
-    <p className="text-secondary mb-0">Enroll today and get a second course FREE</p>
+    <p className="text-secondary mb-0">Enroll in any foundation course and get two specialty courses FREE, plus save $100!</p>
   </div>
 );
 
