@@ -51,7 +51,8 @@ const Makeup20261223ModalHeading: FC = () => (
 
 const Makeup20261223ModalOffer: FC = () => (
   <div className="position-relative z-1 text-center text-lg-end bg-light p-3 rounded-3 border mx-auto" style={{ maxWidth: 300 }}>
-    <div className="small fw-bold text-center text-uppercase">+ Bonus Lashes</div>
+    <div className="fs-2 fw-bold" style={{ color: '#0A0F3D', lineHeight: 1.1 }}>50% OFF</div>
+    <div className="small fw-bold text-uppercase">Additional Certifications</div>
   </div>
 );
 

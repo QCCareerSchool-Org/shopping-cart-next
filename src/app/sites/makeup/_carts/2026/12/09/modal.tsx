@@ -42,7 +42,7 @@ export const Makeup20261209Modal: FC<Props> = props => {
 const Makeup20261209ModalHeading: FC = () => (
   <div className="position-relative z-1 flex-grow-1">
     <div className="d-inline-flex align-items-center gap-2 px-3 py-1 rounded-pill small fw-bold text-uppercase mb-3" style={{ backgroundColor: 'rgba(13, 110, 253, 0.1)', color: '#0A0F3D', border: '1px solid rgba(13, 110, 253, 0.2)' }}>
-      <FaMagic /> Graduate with three professional certifications
+      <FaMagic /> Graduate with two professional certifications
     </div>
     <h2 className="fs-2 fw-bolder mb-2" style={{ color: '#0A0F3D' }}>A Makeup Career that Grows With You</h2>
     <p className="mb-0">Enroll in Master <strong>Makeup Artistry</strong> today and get the <strong>Skincare course</strong> FREE.</p>
@@ -51,7 +51,8 @@ const Makeup20261209ModalHeading: FC = () => (
 
 const Makeup20261209ModalOffer: FC = () => (
   <div className="position-relative z-1 text-center text-lg-end bg-light p-3 rounded-3 border mx-auto" style={{ maxWidth: 300 }}>
-    <div className="small fw-bold text-center text-uppercase">+ Bonus Lashes</div>
+    <div className="fs-2 fw-bold" style={{ color: '#0A0F3D', lineHeight: 1.1 }}>50% OFF</div>
+    <div className="small fw-bold text-uppercase">Additional Certifications</div>
   </div>
 );
 
