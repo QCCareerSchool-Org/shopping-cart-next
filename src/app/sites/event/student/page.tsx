@@ -2,9 +2,10 @@ import { Suspense } from 'react';
 
 import { EventStudent20261116 } from './_carts/2026/11/16';
 import { EventStudent20261128 } from './_carts/2026/11/28';
+import { EventStudent20261223 } from './_carts/2026/12/23';
 import { EventStudentFallback } from './_carts/fallback';
 import { getDate } from '@/lib/getDate';
-import { november16, november28 } from '@/periods';
+import { december23, november16, november28 } from '@/periods';
 import type { PageComponent } from '@/serverComponent';
 
 const EventStudentPage: PageComponent = async props => {
@@ -13,11 +14,13 @@ const EventStudentPage: PageComponent = async props => {
 
   return (
     <Suspense>
-      {november28.contains(date)
-        ? <EventStudent20261128 date={date} period={november28.toDTO()} />
-        : november16.contains(date)
-          ? <EventStudent20261116 date={date} period={november16.toDTO()} />
-          : <EventStudentFallback date={date} />
+      {december23.contains(date)
+        ? <EventStudent20261223 date={date} period={december23.toDTO()} />
+        : november28.contains(date)
+          ? <EventStudent20261128 date={date} period={november28.toDTO()} />
+          : november16.contains(date)
+            ? <EventStudent20261116 date={date} period={november16.toDTO()} />
+            : <EventStudentFallback date={date} />
       }
     </Suspense>
   );
